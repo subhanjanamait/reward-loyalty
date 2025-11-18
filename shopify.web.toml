@@ -1,0 +1,10 @@
+name = "rewardsystem-web"
+roles = ["frontend", "backend"]
+webhooks_path = "/webhooks/app/uninstalled"
+
+[commands]
+# Step 1: Prepare Prisma Client before running anything
+predev = "npx prisma generate"
+
+# Step 2: Apply migrations safely and start the Remix app
+dev = "npx prisma migrate deploy && npm run dev"
